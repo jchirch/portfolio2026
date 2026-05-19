@@ -34,31 +34,32 @@ export const projects: Project[] = [
     ],
   },
   {
-    name: "Poke-Gochi",
+      name: "codecrawler",
+      tagline:
+        "Multi-agent D&D AI orchestration system that coordinates specialized agents to generate dynamic narratives and enforce game rules.",
+      bullets: [
+        "Designed multi-agent orchestration (Narrative, Rules, State) to decompose narrative generation and ensure rule compliance.",
+        "Built a TypeScript/Express backend with PostgreSQL migrations, integrated Google Gemini for AI, and containerized with Docker Compose for reproducible deployment.",
+      ],
+      tech: ["Node.js", "TypeScript", "Express", "Angular", "PostgreSQL", "Docker", "Google Gemini"],
+      image: "https://i.ibb.co/mrNpS8QL/Screenshot-2026-05-18-at-6-55-59-PM.png",
+      links: [
+        { label: "Frontend", href: "https://github.com/jchirch/codecrawler-frontend" },
+        { label: "API", href: "https://github.com/jchirch/codecrawler-api" },
+      ],
+    },
+    {
+    name: "DataProject",
     tagline:
-      "Interactive Tamagotchi app that lets users care for virtual pets, using a Rails API to consume PokéAPI data.",
+      "A single-page web app that turns your Mountain Project tick export into a dashboard, allowing climbers to track their progress.",
     bullets: [
-      "Developed API functionality with ActiveJob & Sidekiq to manage time-sensitive data decay.",
-      "Led a 5-person team in building the greenfield project, handling design, delegation, and presentation.",
+      "Agentic Engineered data crunching at it's finest, with a React front-end and a Python back-end.",
     ],
-    tech: ["Ruby", "Rails", "React", "JavaScript"],
-    image: "https://i.ibb.co/t4v5yvM/pokescreenshot.png",
+    tech: ["React", "JavaScript", "CSS"],
+    image: "https://i.ibb.co/S4TbSXrf/Screenshot-2026-04-22-at-2-19-45-PM.png",
     links: [
-      { label: "Frontend", href: "https://github.com/jchirch/poke-gochi" },
-      { label: "API", href: "https://github.com/jchirch/poke-gochi-API" },
-    ],
-  },
-  {
-    name: "Rancid Tomatillos",
-    tagline:
-      "Enhanced legacy API letting users find movies, vote on ratings, and access detailed film info.",
-    bullets: [
-      "Coupled the app with thorough model and integration testing using Cypress.",
-    ],
-    tech: ["React", "JavaScript", "CSS", "Cypress"],
-    image: "https://i.ibb.co/zhJPwSd/rancidscreenshot.png",
-    links: [
-      { label: "GitHub", href: "https://github.com/jchirch/rancid-tomatillos" },
+      { label: "URL", href: "https://dataprojectcsv.vercel.app/" },
+      { label: "GitHub", href: "https://github.com/jchirch/DataProject" },
     ],
   },
 ];

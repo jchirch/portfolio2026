@@ -7,22 +7,20 @@ export type ExperienceItem = {
 
 export const experience: ExperienceItem[] = [
   {
-    company: "Montanya Distillers",
-    role: "General Manager",
-    date: "Feb. 2022 – Mar. 2024",
+    company: "McGraw Hill",
+    role: "Software Engineer I",
+    date: "April. 2025 – Present",
     bullets: [
-      "Managed a high-performance 14 person team to handle high-volume work orders under tight deadlines.",
-      "Created unique, weekly recipes by integrating industry trends, increasing client retention through innovation.",
+      "I build scalable and interactive learning platforms as part of the Open Learning Engineering Team. I focus on delivering personalized digital experiences for students, teachers, and educators worldwide through innovative, high quality software solutions.",
+      "I collaborate with cross-functional teams to design, develop, deploy, and maintain web applications that enhance the learning experience for users.",
     ],
   },
   {
-    company: "Vail Resorts, Keystone Resort",
-    role: "Manager on Duty, Engineering and Maintenance",
-    date: "Nov. 2017 – May 2021",
+    company: "Freelance Web Developer",
+    role: "Contractor and Designer",
+    date: "April 2024 – Present",
     bullets: [
-      "Managed emergency maintenance calls overnight, ensuring uninterrupted resort operations after hours.",
-      "Learned and applied new technical skills in real-time, adapting to evolving operational challenges.",
-      "Trained team members in new technical skills, improving efficiency and reducing response times by 20%.",
+      "Worked with small local businesses on e-commerce solutions, web design, and research into emerging technologies.",
     ],
   },
 ];

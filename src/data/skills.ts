@@ -15,10 +15,11 @@ export const skillGroups: SkillGroup[] = [
   {
     title: "Languages & Frameworks",
     skills: [
+      { name: "Angular", icon: devicon("angular/angular-original.svg") },
+      { name: "Go", icon: devicon("go/go-original-wordmark.svg") },
+      { name: "Node.js", icon: devicon("nodejs/nodejs-original.svg") },
       { name: "React", icon: devicon("react/react-original.svg") },
-      { name: "JavaScript", icon: devicon("javascript/javascript-original.svg") },
       { name: "TypeScript", icon: devicon("typescript/typescript-original.svg") },
-      { name: "Tailwind CSS", icon: devicon("tailwindcss/tailwindcss-original.svg") },
       { name: "Ruby", icon: devicon("ruby/ruby-original.svg") },
       { name: "Rails", icon: devicon("rails/rails-original-wordmark.svg", "v2.16.0") },
     ],
@@ -48,7 +49,7 @@ export const skillGroups: SkillGroup[] = [
   {
     title: "Currently Learning",
     skills: [
-      { name: "Angular", icon: devicon("angular/angular-original.svg") },
+      { name: "AWS", icon: devicon("amazonwebservices/amazonwebservices-original-wordmark.svg") },
       { name: "Next.js", icon: devicon("nextjs/nextjs-original-wordmark.svg") },
       { name: "Python", icon: devicon("python/python-original.svg") },
       { name: "Django", icon: devicon("django/django-plain.svg") },
