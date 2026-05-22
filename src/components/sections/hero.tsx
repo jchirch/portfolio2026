@@ -35,35 +35,37 @@ export function Hero() {
           </div>
         </div>
         <div>
-          <h1 className="text-4xl font-semibold tracking-tight sm:text-5xl md:text-6xl">
-            {site.name}
-          </h1>
-          <p className="mt-3 text-lg text-muted sm:text-xl">
-            {site.title}
-            <span className="mx-2 text-border">/</span>
-            <span className="text-foreground/80">Angular · TypeScript · Go · Next.js</span>
-          </p>
-          <ul className="mt-6 flex flex-wrap gap-x-6 gap-y-2 text-sm text-muted">
-            <li className="inline-flex items-center gap-2">
-              <MapPin className="h-4 w-4 text-accent" />
-              {site.location}
-            </li>
-            <li className="inline-flex items-center gap-2">
-              <Phone className="h-4 w-4 text-accent" />
-              <a href={`tel:${site.phone}`} className="hover:text-foreground">
-                {site.phone}
-              </a>
-            </li>
-            <li className="inline-flex items-center gap-2">
-              <Mail className="h-4 w-4 text-accent" />
-              <a
-                href={`mailto:${site.email}`}
-                className="hover:text-foreground"
-              >
-                {site.email}
-              </a>
-            </li>
-          </ul>
+          <div data-party-window>
+            <h1 className="text-4xl font-semibold tracking-tight sm:text-5xl md:text-6xl">
+              {site.name}
+            </h1>
+            <p className="mt-3 text-lg text-muted sm:text-xl">
+              {site.title}
+              <span className="mx-2 text-border">/</span>
+              <span className="text-foreground/80">Angular · TypeScript · Go · Next.js</span>
+            </p>
+            <ul className="mt-6 flex flex-wrap gap-x-6 gap-y-2 text-sm text-muted">
+              <li className="inline-flex items-center gap-2">
+                <MapPin className="h-4 w-4 text-accent" />
+                {site.location}
+              </li>
+              <li className="inline-flex items-center gap-2">
+                <Phone className="h-4 w-4 text-accent" />
+                <a href={`tel:${site.phone}`} className="hover:text-foreground">
+                  {site.phone}
+                </a>
+              </li>
+              <li className="inline-flex items-center gap-2">
+                <Mail className="h-4 w-4 text-accent" />
+                <a
+                  href={`mailto:${site.email}`}
+                  className="hover:text-foreground"
+                >
+                  {site.email}
+                </a>
+              </li>
+            </ul>
+          </div>
           <div className="mt-8 flex flex-wrap items-center gap-3">
             <a
               href={site.resumeUrl}

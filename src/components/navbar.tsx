@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { site } from "@/data/site";
 import { ThemeToggle } from "@/components/theme-toggle";
+import { PartyToggle } from "@/components/party-toggle";
 
 export function Navbar() {
   return (
@@ -36,6 +37,7 @@ export function Navbar() {
             Resume
           </a>
           <ThemeToggle />
+          <PartyToggle />
         </div>
       </nav>
     </header>

@@ -31,7 +31,7 @@ export function About() {
               >
                 resume
               </a>
-              &nbsp;— let&apos;s collaborate.
+              &nbsp; let&apos;s collaborate!
             </p>
           </div>
         </aside>

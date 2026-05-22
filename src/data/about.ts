@@ -5,5 +5,5 @@ export const about = {
     "I have a jack-of-all-trades background from studying blacksmithing and genetics in my undergrad to managing a team of emergency maintenance technicians for Colorado ski resorts. I bring an analytical, creative approach to everything I do, leveraging my unique experiences to solve problems in innovative ways.",
     "When I'm not at my computer I spend my time rock and ice climbing, thru-hiking, and playing DnD (I learned on 1st edition!).",
   ],
-  preferredLocations: "Remote/Hybrid near Denver, Boulder, or Fort Collins, CO.",
+  preferredLocations: "Remote or Lander, WY",
 } as const;

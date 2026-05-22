@@ -7,7 +7,7 @@ export const site = {
   email: "cchirchirillo3@gmail.com",
   phone: "704-998-8006",
   resumeUrl:
-    "https://drive.google.com/file/d/1Jxnaw5LPDs8QvUv-bMC6_IIbmRi324q7/view?usp=sharing",
+    "https://drive.google.com/file/d/1EyJR1hRePYthrB60hp-GoLZoxxbmqWRj/view",
   profileImage: "/img/jcheadshot.png",
   logo: "/img/logo.png",
   socials: {
